@@ -1,4 +1,4 @@
-# hi im awethio ;-;
+# hi im that one person with too many online names ;-;
 
 hmmmm... i have some questions for you:
 * HOW DID YOU GET HERE?
